@@ -42,7 +42,9 @@ QUICK SETUP ON WINDOWS (about 5 minutes)
 
 MAC, LINUX, OR SETTING UP BY HAND
 ---------------------------------
-Follow the full guide (link at the top).
+On Mac or Linux, run ./setup.sh in Terminal and follow the prompts.
+Then add the connector in Claude as described above.
+To set it up by hand, follow the full guide (link at the top).
 
 
 COSTS
