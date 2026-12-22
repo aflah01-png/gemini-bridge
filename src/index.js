@@ -67,7 +67,14 @@ const TOOLS = [
 ];
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, rawEnv) {
+    // Trim secrets: values piped in by scripts can carry a trailing newline.
+    const env = {
+      ACCESS_TOKEN: (rawEnv.ACCESS_TOKEN || "").trim(),
+      GEMINI_API_KEY: (rawEnv.GEMINI_API_KEY || "").trim(),
+      TEXT_MODEL: (rawEnv.TEXT_MODEL || "").trim(),
+      IMAGE_MODEL: (rawEnv.IMAGE_MODEL || "").trim(),
+    };
     const url = new URL(request.url);
     const parts = url.pathname.split("/").filter(Boolean); // ["mcp", "<token>"]
 

@@ -31,6 +31,24 @@ Prices change. Check the current ones at https://ai.google.dev/pricing before yo
 
 ---
 
+## Quick setup on Windows (about 5 minutes)
+
+A script can do Steps 2 to 5 for you: it deploys the Worker, stores your secrets, tests the connection and copies your connector URL to the clipboard.
+
+1. Get a Gemini API key (Step 1 below).
+2. On this repo's GitHub page, click **Code** > **Download ZIP**, then unzip it.
+3. Double-click **`setup.bat`** in the unzipped folder and follow the prompts.
+   - If Windows shows a security warning, click **More info** > **Run anyway**. You can read exactly what it does in [`scripts/setup.ps1`](scripts/setup.ps1).
+   - If you don't have Node.js, the script offers to install it. Then run `setup.bat` again.
+   - Your browser opens once so you can approve the Cloudflare sign-in.
+4. Do Step 6 (connect it to Claude) and Step 7 (test).
+
+Running the script again later creates a new access token, so you would need to update the connector URL in Claude.
+
+On Mac or Linux, or if you prefer doing it by hand, follow the steps below.
+
+---
+
 ## Step 1: Get a Gemini API key
 
 1. Go to https://aistudio.google.com and sign in with your Google account.
