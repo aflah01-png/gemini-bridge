@@ -40,3 +40,6 @@ Unofficial project. Not affiliated with Google or Anthropic. You bring your own 
 
 ## License
 MIT
+
+## New here?
+Follow the step-by-step [setup guide](SETUP.md).
