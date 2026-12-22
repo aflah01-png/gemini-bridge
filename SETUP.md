@@ -48,7 +48,7 @@ Running the script again later creates a new access token, so you would need to 
 ## Quick setup on Mac or Linux (about 5 minutes)
 
 1. Get a Gemini API key (Step 1 below).
-2. Download and unzip this repo, then run `./setup.sh` in Terminal.
+2. Download and unzip this repo, then run `bash setup.sh` in Terminal.
    - The script checks for Node.js, signs you in to Cloudflare, deploys the Worker, stores your secrets and tests the connector.
    - Paste your workers.dev address when prompted. Your key and token are not saved to a file.
 3. Do Step 6 (connect it to Claude) and Step 7 (test).

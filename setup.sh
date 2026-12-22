@@ -80,8 +80,8 @@ while [ "$i" -lt 6 ] && [ "$ok" = false ]; do
     if response=$(curl --silent --show-error --max-time 30 \
         --header 'Content-Type: application/json' \
         --data "$body" "$url" 2>/dev/null); then
-        if printf '%s' "$response" | grep -Eq '"result"[[:space:]]*:' &&
-            ! printf '%s' "$response" | grep -Eq '"isError"[[:space:]]*:[[:space:]]*true'; then
+        if grep -Eq '"result"[[:space:]]*:' <<<"$response" &&
+            ! grep -Eq '"isError"[[:space:]]*:[[:space:]]*true' <<<"$response"; then
             ok=true
         else
             msg="The connector returned an error response."
