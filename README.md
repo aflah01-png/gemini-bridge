@@ -34,3 +34,9 @@ npx wrangler deploy
 - Workers Free plan: over the daily limit, requests fail (Error 1027); nothing is billed.
 - Gemini billing is prepaid with auto-reload off.
 - Requests without the correct token get 404.
+
+## Disclaimer
+Unofficial project. Not affiliated with Google or Anthropic. You bring your own Gemini API key and Cloudflare account and are responsible for their costs.
+
+## License
+MIT
