@@ -45,7 +45,15 @@ A script can do Steps 2 to 5 for you: it deploys the Worker, stores your secrets
 
 Running the script again later creates a new access token, so you would need to update the connector URL in Claude.
 
-On Mac or Linux, or if you prefer doing it by hand, follow the steps below.
+## Quick setup on Mac or Linux (about 5 minutes)
+
+1. Get a Gemini API key (Step 1 below).
+2. Download and unzip this repo, then run `bash setup.sh` in Terminal.
+   - The script checks for Node.js, signs you in to Cloudflare, deploys the Worker, stores your secrets and tests the connector.
+   - Paste your workers.dev address when prompted. Your key and token are not saved to a file.
+3. Do Step 6 (connect it to Claude) and Step 7 (test).
+
+If you prefer setting it up by hand, follow the steps below.
 
 ---
 
