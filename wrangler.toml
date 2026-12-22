@@ -6,7 +6,8 @@ compatibility_date = "2026-12-01"
 # (Settings > Variables and Secrets) or with:
 #   npx wrangler secret put GEMINI_API_KEY
 #   npx wrangler secret put ACCESS_TOKEN
-
-[vars]
-TEXT_MODEL = "gemini-flash-latest"
-IMAGE_MODEL = "gemini-3.1-flash-image"
+#
+# Model defaults live in src/index.js. To change them, add TEXT_MODEL or
+# IMAGE_MODEL as plain-text variables in the Cloudflare dashboard.
+# They are deliberately not set here: a [vars] block in this file would
+# overwrite dashboard values every time you run `wrangler deploy`.
