@@ -1,0 +1,82 @@
+GEMINI-BRIDGE - START HERE
+==========================
+
+Lets Claude use Google Gemini: generate images, watch YouTube videos,
+and get a second opinion on your drafts.
+Free to host on Cloudflare. No coding needed.
+
+Full guide with pictures and troubleshooting:
+https://github.com/aflah01-png/gemini-bridge/blob/main/SETUP.md
+
+
+WHAT YOU NEED
+-------------
+- A Google account (for a Gemini API key)
+- A free Cloudflare account (https://dash.cloudflare.com)
+- A Claude account whose plan lets you add custom connectors
+  (check Settings > Connectors in Claude)
+
+
+QUICK SETUP ON WINDOWS (about 5 minutes)
+----------------------------------------
+1. Get a Gemini API key:
+   Go to https://aistudio.google.com, click "Get API key",
+   then "Create API key". Copy it. Never paste it into a chat.
+
+2. Double-click setup.bat in this folder and follow the prompts.
+   - If Windows shows a warning, click "More info" > "Run anyway".
+     You can read what the script does in scripts\setup.ps1.
+   - If you don't have Node.js, it offers to install it.
+     Then double-click setup.bat again.
+   - Your browser opens once to approve the Cloudflare sign-in.
+   - At the end, your connector URL is copied to your clipboard.
+
+3. In Claude: Settings > Connectors > Add custom connector.
+   Name: Gemini
+   URL:  paste the connector URL
+   Leave any OAuth fields empty and click Add.
+
+4. Test it in a new Claude chat:
+   "List my Gemini models"
+
+
+MAC, LINUX, OR SETTING UP BY HAND
+---------------------------------
+Follow the full guide (link at the top).
+
+
+COSTS
+-----
+- Cloudflare: free. If you pass the daily limit, requests just fail
+  until midnight UTC. Nothing is billed.
+- Gemini text and YouTube: free tier available.
+- Gemini images: paid per image. Needs billing turned on in
+  Google AI Studio. Current prices: https://ai.google.dev/pricing
+- Privacy: on Gemini's free tier, Google may use what you send to
+  improve its products. On the paid tier it does not.
+
+
+STAY SAFE
+---------
+- Your connector URL contains your access token. Treat it like a
+  password. Save it in a password manager.
+- Use prepaid billing for Gemini and keep auto-reload off, so the
+  most you can lose is the balance you loaded.
+- Turn on two-step verification for your Google and Cloudflare
+  accounts.
+- Running setup.bat again creates a NEW access token. You would then
+  need to update the connector URL in Claude.
+
+
+COMMON PROBLEMS
+---------------
+"Not found" / 404 ........ URL or token is wrong. Check the full URL.
+Gemini API error 402 ..... No credit left. Add funds in AI Studio.
+Gemini API error 429 ..... Free tier limit hit. Wait, or add billing.
+Cloudflare Error 1027 .... Daily free limit hit. Wait until midnight UTC.
+
+More fixes in the full guide (link at the top).
+
+
+Unofficial project. Not affiliated with Google or Anthropic.
+MIT License - see LICENSE.

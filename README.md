@@ -2,7 +2,7 @@
 
 **Let Claude use Google Gemini: generate images, watch YouTube videos, and get a second opinion on your drafts.** Free to host. No coding or installs needed. Works in Claude on web, desktop and phone.
 
-**New here? Follow the [step-by-step setup guide](SETUP.md).** On Windows, double-click `setup.bat` and it does most of the work in about 5 minutes.
+**New here? Follow the [step-by-step setup guide](SETUP.md).** On Windows, double-click `setup.bat` and it does most of the work in about 5 minutes. Downloaded the ZIP? Open `START-HERE.txt`.
 
 ## What it looks like
 
